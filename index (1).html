@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassmorphism Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="glass-container">
+        <div class="top-bar">
+            <span>&larr;</span>
+            <span>Now Playing</span>
+            <span>&bull;&bull;&bull;</span>
+        </div>
+
+        <div class="album-wrapper">
+            <div class="album-image">
+                <img src="gradient-album-cover-template_23-2150597439.avif" alt="Album Art" id="track-art">
+            </div>
+        </div>
+
+        <div class="song-details">
+            <h1>PRANESH</h1>
+            <p>National Anthom</p>
+        </div>
+
+        <div class="progress-section">
+            <input type="range" min="0" max="100" value="30" class="slider">
+            <div class="time-stamps">
+                <span>1:24</span>
+                <span>4:10</span>
+            </div>
+        </div>
+
+        <div class="player-controls">
+            <button class="ctrl-btn">Shuffle</button>
+            <button class="ctrl-btn main">Prev</button>
+            <button class="play-trigger" id="playBtn">▶</button>
+            <button class="ctrl-btn main">Next</button>
+            <button class="ctrl-btn">Repeat</button>
+        </div>
+    </div>
+
+</body>
+</html>
